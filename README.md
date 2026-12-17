@@ -57,7 +57,7 @@ SpikingWAM uses an estimated **1.467 mJ per LIBERO plan**, including 0.821 mJ fo
 
 ## Robot demonstration
 
-On an **SO-101** arm, SpikingWAM placed the green cube in the left cup in **7 of 10 trials**. The estimated energy was **3.07 mJ per plan**. Mean inference latency was **4.4 ms**, with **0.63 GiB** peak GPU memory measured on an H100 in BF16.
+On an **SO-101** arm, SpikingWAM placed the green cube in the left cup in **14 of 20 trials**. The estimated energy was **3.07 mJ per plan**. Mean inference latency was **4.4 ms**, with **0.63 GiB** peak GPU memory measured on an H100 in BF16.
 
 <p align="center">
   <img src="docs/assets/so101-rollout.png" width="850" alt="External and wrist camera views of the SO-101 arm grasping the green cube and placing it in the left cup.">
